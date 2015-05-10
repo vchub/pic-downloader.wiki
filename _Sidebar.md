@@ -8,7 +8,6 @@ paragraph
 
 [page2](page-2)
 
-`def f(x=2):`
-  `return x`
+
 
 
