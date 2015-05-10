@@ -4,7 +4,7 @@ paragraph
 
 [link to home](/vchub/pic-downloader/wiki)
 
-[home]()
+[home](.)
 
 [page2](page-2)
 
